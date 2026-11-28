@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ระบบจัดการสินค้า DeskReview">
+    <title>จัดการสินค้า | DeskReview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="myweb.css">
+    <script src="js/products-data.js" defer></script>
+    <script src="js/admin.js" defer></script>
+</head>
+
+<body><a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
+    <header class="site-header">
+        <div class="container header-inner"><a class="brand" href="index.html">Desk<span>Review</span></a>
+            <nav class="main-nav" aria-label="เมนูหลัก"><a href="index.html">กลับหน้าเว็บไซต์</a></nav><a class="admin-link" href="index.html">ดูหน้าเว็บไซต์ ↗</a></div>
+    </header>
+    <main id="main-content">
+        <section class="section admin-section" style="min-height:75vh">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">SITE MANAGEMENT</p>
+                        <h2>จัดการข้อมูลสินค้า</h2>
+                        <p class="section-description">เพิ่ม แก้ไข หรือลบรายการสินค้าที่แสดงบนหน้า DeskReview</p>
+                    </div><button class="button button-primary" type="button" id="show-admin-form">＋ เพิ่มสินค้า</button></div>
+                <form class="admin-form" id="admin-form" hidden>
+                    <div class="form-heading">
+                        <h3 id="admin-form-title">เพิ่มสินค้าใหม่</h3><button type="button" class="icon-button" id="cancel-admin-form" aria-label="ปิดฟอร์ม">✕</button></div><input type="hidden" name="id">
+                    <div class="form-grid">
+                        <div class="form-field"><label for="item-name">ชื่อสินค้า *</label><input id="item-name" name="name" type="text" required maxlength="100"></div>
+                        <div class="form-field"><label for="item-brand">แบรนด์ *</label><input id="item-brand" name="brand" type="text" required maxlength="60"></div>
+                        <div class="form-field"><label for="item-category">หมวดหมู่ *</label><select id="item-category" name="category" required><option value="mouse">Mouse</option><option value="keyboard">Keyboard</option><option value="monitor">Monitor</option><option value="chair">Chair</option><option value="desk">Desk</option><option value="accessory">Accessories</option></select></div>
+                        <div class="form-field"><label for="item-price">ราคา (บาท) *</label><input id="item-price" name="price" type="number" min="0" step="1" required></div>
+                        <div class="form-field"><label for="item-rating">คะแนนรีวิว (0–5)</label><input id="item-rating" name="rating" type="number" min="0" max="5" step="0.1" value="5"></div>
+                        <div class="form-field"><label for="item-image">URL รูปภาพ</label><input id="item-image" name="image" type="text" placeholder="assets/example.webp"></div>
+                        <div class="form-field form-field-wide"><label for="item-video">YouTube URL</label><input id="item-video" name="videoUrl" type="url" placeholder="https://www.youtube.com/watch?v=..."></div>
+                        <div class="form-field form-field-wide"><label for="item-short-desc">คำบรรยายสั้น</label><input id="item-short-desc" name="shortDesc" type="text" maxlength="160"></div>
+                        <div class="form-field form-field-wide"><label for="item-desc">รายละเอียดสินค้า</label><textarea id="item-desc" name="desc" rows="3"></textarea></div>
+                        <div class="form-field form-field-wide checkbox-row"><label><input name="isFeatured" type="checkbox" checked> สินค้าแนะนำ</label><label><input name="weeklyPick" type="checkbox"> รีวิวประจำสัปดาห์</label></div>
+                    </div>
+                    <div class="form-actions"><button type="button" class="button button-secondary" id="cancel-admin-form-bottom">ยกเลิก</button><button type="submit" class="button button-primary">บันทึกข้อมูล</button></div>
+                </form>
+                <div class="table-wrap">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>สินค้า</th>
+                                <th>หมวดหมู่</th>
+                                <th>ราคา</th>
+                                <th>คะแนน</th>
+                                <th>จัดการ</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-table-body">
+                            <tr>
+                                <td colspan="5">กำลังโหลดข้อมูล...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="admin-notice">ข้อมูลจะบันทึกใน Local Storage ของเบราว์เซอร์นี้เท่านั้น หากเปิดเว็บไซต์บนอุปกรณ์หรือเบราว์เซอร์อื่น ข้อมูลจะไม่ซิงก์กัน และระบบนี้ยังไม่มีการเข้าสู่ระบบหรือฐานข้อมูลออนไลน์</p>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-inner"><a class="brand brand-footer" href="index.html">Desk<span>Review</span></a>
+            <p>© 2026 DeskReview. Built for desk setup lovers.</p><a href="index.html">กลับหน้าเว็บไซต์ ↑</a></div>
+    </footer>
+</body>
+
+</html>

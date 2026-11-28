@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DeskReview แพลตฟอร์มรีวิวอุปกรณ์แต่งโต๊ะคอม">
+    <title>DeskReview | รีวิวอุปกรณ์แต่งโต๊ะคอม</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="myweb.css">
+    <script src="js/products-data.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="DeskReview หน้าแรก">Desk<span>Review</span></a>
+            <nav class="main-nav" aria-label="เมนูหลัก">
+                <a href="index.html">หน้าแรก</a><a href="#products">สินค้า</a><a href="#about">เกี่ยวกับเรา</a>
+            </nav>
+            <a class="admin-link" href="admin.html">จัดการสินค้า <span aria-hidden="true">↗</span></a>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow hero-eyebrow">YOUR DESK, YOUR STYLE</p>
+                    <h1>อัปเกรดโต๊ะคอม<br><span>ในแบบที่เป็นคุณ</span></h1>
+                    <p class="hero-description">รวมรีวิวอุปกรณ์แต่งโต๊ะคอม ตั้งแต่เมาส์ คีย์บอร์ด จอภาพ ไปจนถึงอุปกรณ์เสริม พร้อมข้อมูลที่ช่วยให้เลือกซื้อได้ง่ายขึ้น</p>
+                    <div class="hero-actions"><a class="button button-primary" href="#products">เลือกชมสินค้า <span aria-hidden="true">→</span></a><a class="button button-secondary" href="#about">เกี่ยวกับ DeskReview</a></div>
+                    <div class="hero-stats">
+                        <div><strong>10+</strong><span>สินค้ารีวิว</span></div>
+                        <div><strong>6</strong><span>หมวดหมู่</span></div>
+                        <div><strong>100%</strong><span>เพื่อคนรักโต๊ะคอม</span></div>
+                    </div>
+                </div>
+                <div class="hero-art">
+                    <img class="hero-logo" src="assets/icon.jpg" alt="DeskReview logo">
+                </div>
+            </div>
+        </section>
+
+        <section class="section category-section" aria-labelledby="category-title">
+            <div class="container">
+                <div class="section-heading compact-heading">
+                    <div>
+                        <p class="eyebrow">BROWSE BY CATEGORY</p>
+                        <h2 id="category-title">เลือกตามหมวดหมู่</h2>
+                    </div>
+                </div>
+                <nav class="category-list" aria-label="กรองหมวดหมู่สินค้า">
+                    <button class="category-button is-active" type="button" data-category-filter="all" aria-pressed="true">ทั้งหมด</button>
+                    <button class="category-button" type="button" data-category-filter="mouse" aria-pressed="false">เมาส์</button>
+                    <button class="category-button" type="button" data-category-filter="keyboard" aria-pressed="false">คีย์บอร์ด</button>
+                    <button class="category-button" type="button" data-category-filter="monitor" aria-pressed="false">จอภาพ</button>
+                    <button class="category-button" type="button" data-category-filter="chair" aria-pressed="false">เก้าอี้</button>
+                    <button class="category-button" type="button" data-category-filter="desk" aria-pressed="false">โต๊ะ</button>
+                    <button class="category-button" type="button" data-category-filter="accessory" aria-pressed="false">อุปกรณ์เสริม</button>
+                </nav>
+            </div>
+        </section>
+
+        <section class="section products-section" id="products" aria-labelledby="products-title">
+            <div class="container">
+                <div class="section-heading products-heading">
+                    <div>
+                        <p class="eyebrow">CURATED FOR YOUR SETUP</p>
+                        <h2 id="products-title">สินค้าแนะนำ</h2>
+                        <p class="section-description">คัดสรรอุปกรณ์ยอดนิยมสำหรับโต๊ะคอมของคุณ</p>
+                    </div>
+                    <form class="search-form" role="search" id="search-form"><label class="visually-hidden" for="product-search">ค้นหาสินค้า</label><span aria-hidden="true">⌕</span><input id="product-search" type="search" placeholder="ค้นหาสินค้า หรือแบรนด์..."><button type="submit">ค้นหา</button></form>
+                </div>
+                <p class="results-count" id="results-count" aria-live="polite">แสดงสินค้าทั้งหมด</p>
+                <div class="product-grid" id="product-grid">
+                    <article class="product-card" data-product-card data-id="1" data-category="mouse" data-search="logitech g pro x superlight 2 logitech เหมาะสำหรับ เกม fps และการแข่งขัน" data-record="{&quot;id&quot;:&quot;1&quot;,&quot;name&quot;:&quot;Logitech G Pro X Superlight 2&quot;,&quot;brand&quot;:&quot;LOGITECH&quot;,&quot;category&quot;:&quot;mouse&quot;,&quot;price&quot;:4290,&quot;rating&quot;:4.8,&quot;image&quot;:&quot;assets/gpro.webp&quot;,&quot;videoUrl&quot;:&quot;https://www.youtube.com/watch?v=gdfqvCcpciI&quot;,&quot;shortDesc&quot;:&quot;เหมาะสำหรับ เกม FPS และการแข่งขัน&quot;,&quot;desc&quot;:&quot;เมาส์ไร้สายระดับโปรที่ถูกพัฒนาเพื่อชัยชนะ น้ำหนักเบาเพียง 60 กรัม เซ็นเซอร์ HERO 2 ใหม่ล่าสุด แม่นยำที่สุด&quot;,&quot;isFeatured&quot;:true,&quot;weeklyPick&quot;:true,&quot;specs&quot;:[{&quot;label&quot;:&quot;การเชื่อมต่อ&quot;,&quot;value&quot;:&quot;LIGHTSPEED Wireless&quot;},{&quot;label&quot;:&quot;DPI&quot;,&quot;value&quot;:&quot;32000&quot;},{&quot;label&quot;:&quot;น้ำหนัก&quot;,&quot;value&quot;:&quot;60g&quot;},{&quot;label&quot;:&quot;แบตเตอรี่&quot;,&quot;value&quot;:&quot;95 ชั่วโมง&quot;}]}">
+                        <button class="product-image-button" type="button" data-open-product="1" aria-label="ดูรายละเอียด Logitech G Pro X Superlight 2"><img class="product-image" src="assets/gpro.webp" alt="Logitech G Pro X Superlight 2" loading="lazy" onerror="this.src='https://placehold.co/640x480/f1f5f9/64748b?text=DeskReview'"></button>
+                        <div class="product-content">
+                            <div class="product-tags"><span class="tag tag-featured">แนะนำ</span><span class="tag tag-weekly">รีวิวประจำสัปดาห์</span></div>
+                            <p class="eyebrow">LOGITECH</p>
+                            <h3>Logitech G Pro X Superlight 2</h3>
+                            <p class="product-desc">เหมาะสำหรับ เกม FPS และการแข่งขัน</p>
+                            <div class="product-bottom"><strong>฿4,290</strong><span class="rating">★ 4.8</span></div><button class="text-link" type="button" data-open-product="1">ดูรายละเอียด <span aria-hidden="true">→</span></button></div>
+                    </article>
+                    <article class="product-card" data-product-card data-id="2" data-category="mouse" data-search="razer deathadder v3 pro razer ergonomic ขั้นสุด น้ำหนักเบา" data-record="{&quot;id&quot;:&quot;2&quot;,&quot;name&quot;:&quot;Razer DeathAdder V3 Pro&quot;,&quot;brand&quot;:&quot;RAZER&quot;,&quot;category&quot;:&quot;mouse&quot;,&quot;price&quot;:5490,&quot;rating&quot;:4.9,&quot;image&quot;:&quot;assets/razer.webp&quot;,&quot;videoUrl&quot;:&quot;https://www.youtube.com/watch?v=PkRmgEs7QD0&quot;,&quot;shortDesc&quot;:&quot;Ergonomic ขั้นสุด น้ำหนักเบา&quot;,&quot;desc&quot;:&quot;เมาส์ทรงสรีระศาสตร์ที่เกมเมอร์มืออาชีพเลือกใช้ อัปเกรดเซ็นเซอร์และน้ำหนักให้เบาขึ้นกว่ารุ่นก่อน&quot;,&quot;isFeatured&quot;:true,&quot;weeklyPick&quot;:false,&quot;specs&quot;:[{&quot;label&quot;:&quot;การเชื่อมต่อ&quot;,&quot;value&quot;:&quot;Razer HyperSpeed Wireless&quot;},{&quot;label&quot;:&quot;DPI&quot;,&quot;value&quot;:&quot;30000&quot;},{&quot;label&quot;:&quot;น้ำหนัก&quot;,&quot;value&quot;:&quot;63g&quot;}]}">
+                        <button class="product-image-button" type="button" data-open-product="2" aria-label="ดูรายละเอียด Razer DeathAdder V3 Pro"><img class="product-image" src="assets/razer.webp" alt="Razer DeathAdder V3 Pro" loading="lazy" onerror="this.src='https://placehold.co/640x480/f1f5f9/64748b?text=DeskReview'"></button>
+                        <div class="product-content">
+                            <div class="product-tags"><span class="tag tag-featured">แนะนำ</span></div>
+                            <p class="eyebrow">RAZER</p>
+                            <h3>Razer DeathAdder V3 Pro</h3>
+                            <p class="product-desc">Ergonomic ขั้นสุด น้ำหนักเบา</p>
+                            <div class="product-bottom"><strong>฿5,490</strong><span class="rating">★ 4.9</span></div><button class="text-link" type="button" data-open-product="2">ดูรายละเอียด <span aria-hidden="true">→</span></button></div>
+                    </article>
+                    <article class="product-card" data-product-card data-id="3" data-category="mouse" data-search="onikuma cw917 wireless onikuma เหมาะสำหรับ เริ่มต้นแต่งโต๊ะ" data-record="{&quot;id&quot;:&quot;3&quot;,&quot;name&quot;:&quot;ONIKUMA CW917 Wireless&quot;,&quot;brand&quot;:&quot;ONIKUMA&quot;,&quot;category&quot;:&quot;mouse&quot;,&quot;price&quot;:249,&quot;rating&quot;:4.3,&quot;image&quot;:&quot;assets/oni.webp&quot;,&quot;videoUrl&quot;:&quot;https://www.youtube.com/watch?v=Y68mNLZBvwE&quot;,&quot;shortDesc&quot;:&quot;เหมาะสำหรับ เริ่มต้นแต่งโต๊ะ&quot;,&quot;desc&quot;:&quot;เมาส์ไร้สายราคาประหยัดจาก ONIKUMA น้ำหนักเบาใช้งานสบาย มีไฟ RGB สวยงาม คุ้มค่าสำหรับคนงบจำกัด&quot;,&quot;isFeatured&quot;:true,&quot;weeklyPick&quot;:false,&quot;specs&quot;:[{&quot;label&quot;:&quot;การเชื่อมต่อ&quot;,&quot;value&quot;:&quot;2.4G Wireless&quot;},{&quot;label&quot;:&quot;DPI&quot;,&quot;value&quot;:&quot;800-6400&quot;},{&quot;label&quot;:&quot;ไฟ&quot;,&quot;value&quot;:&quot;RGB&quot;},{&quot;label&quot;:&quot;รับประกัน&quot;,&quot;value&quot;:&quot;2 ปี&quot;}]}">
+                        <button class="product-image-button" type="button" data-open-product="3" aria-label="ดูรายละเอียด ONIKUMA CW917 Wireless"><img class="product-image" src="assets/oni.webp" alt="ONIKUMA CW917 Wireless" loading="lazy" onerror="this.src='https://placehold.co/640x480/f1f5f9/64748b?text=DeskReview'"></button>
+                        <div class="product-content">
+                            <div class="product-tags"><span class="tag tag-featured">แนะนำ</span></div>
+                            <p class="eyebrow">ONIKUMA</p>
+                            <h3>ONIKUMA CW917 Wireless</h3>
+                            <p class="product-desc">เหมาะสำหรับ เริ่มต้นแต่งโต๊ะ</p>
+                            <div class="product-bottom"><strong>฿249</strong><span class="rating">★ 4.3</span></div><button class="text-link" type="button" data-open-product="3">ดูรายละเอียด <span aria-hidden="true">→</span></button></div>
+                    </article>
+                    <article class="product-card" data-product-card data-id="5" data-category="keyboard" data-search="keychron q1 pro keychron custom keyboard ไร้สายที่สมบูรณ์แบบ" data-record="{&quot;id&quot;:&quot;5&quot;,&quot;name&quot;:&quot;Keychron Q1 Pro&quot;,&quot;brand&quot;:&quot;KEYCHRON&quot;,&quot;category&quot;:&quot;keyboard&quot;,&quot;price&quot;:6990,&quot;rating&quot;:4.8,&quot;image&quot;:&quot;assets/q1.webp&quot;,&quot;videoUrl&quot;:&quot;https://www.youtube.com/watch?v=aGKksJ68odg&quot;,&quot;shortDesc&quot;:&quot;Custom Keyboard ไร้สายที่สมบูรณ์แบบ&quot;,&quot;desc&quot;:&quot;คีย์บอร์ดอลูมิเนียมระดับพรีเมียม รองรับ QMK/VIA พร้อมการเชื่อมต่อไร้สาย Bluetooth&quot;,&quot;isFeatured&quot;:true,&quot;weeklyPick&quot;:false,&quot;specs&quot;:[{&quot;label&quot;:&quot;Layout&quot;,&quot;value&quot;:&quot;75%&quot;},{&quot;label&quot;:&quot;วัสดุ&quot;,&quot;value&quot;:&quot;Full CNC Aluminum&quot;},{&quot;label&quot;:&quot;การเชื่อมต่อ&quot;,&quot;value&quot;:&quot;Bluetooth 5.1 / Type-C&quot;}]}">
+                        <button class="product-image-button" type="button" data-open-product="5" aria-label="ดูรายละเอียด Keychron Q1 Pro"><img class="product-image" src="assets/q1.webp" alt="Keychron Q1 Pro" loading="lazy" onerror="this.src='https://placehold.co/640x480/f1f5f9/64748b?text=DeskReview'"></button>
+                        <div class="product-content">
+                            <div class="product-tags"><span class="tag tag-featured">แนะนำ</span></div>
+                            <p class="eyebrow">KEYCHRON</p>
+                            <h3>Keychron Q1 Pro</h3>
+                            <p class="product-desc">Custom Keyboard ไร้สายที่สมบูรณ์แบบ</p>
+                            <div class="product-bottom"><strong>฿6,990</strong><span class="rating">★ 4.8</span></div><button class="text-link" type="button" data-open-product="5">ดูรายละเอียด <span aria-hidden="true">→</span></button></div>
+                    </article>
+                    <article class="product-card" data-product-card data-id="6" data-category="monitor" data-search="samsung odyssey g9 samsung จอโค้ง ultra-wide สุดอลังการ" data-record="{&quot;id&quot;:&quot;6&quot;,&quot;name&quot;:&quot;Samsung Odyssey G9&quot;,&quot;brand&quot;:&quot;SAMSUNG&quot;,&quot;category&quot;:&quot;monitor&quot;,&quot;price&quot;:42900,&quot;rating&quot;:4.9,&quot;image&quot;:&quot;assets/sam.webp&quot;,&quot;videoUrl&quot;:&quot;https://www.youtube.com/watch?v=umJwCS442qs&quot;,&quot;shortDesc&quot;:&quot;จอโค้ง Ultra-wide สุดอลังการ&quot;,&quot;desc&quot;:&quot;เปิดประสบการณ์ใหม่ด้วยจอภาพโค้ง 1000R ขนาด 49 นิ้ว เทคโนโลยี QLED ให้สีสันสมจริง&quot;,&quot;isFeatured&quot;:true,&quot;weeklyPick&quot;:false,&quot;specs&quot;:[{&quot;label&quot;:&quot;ขนาด&quot;,&quot;value&quot;:&quot;49 นิ้ว&quot;},{&quot;label&quot;:&quot;Resolution&quot;,&quot;value&quot;:&quot;5120 x 1440&quot;},{&quot;label&quot;:&quot;Refresh Rate&quot;,&quot;value&quot;:&quot;240Hz&quot;}]}">
+                        <button class="product-image-button" type="button" data-open-product="6" aria-label="ดูรายละเอียด Samsung Odyssey G9"><img class="product-image" src="assets/sam.webp" alt="Samsung Odyssey G9" loading="lazy" onerror="this.src='https://placehold.co/640x480/f1f5f9/64748b?text=DeskReview'"></button>
+                        <div class="product-content">
+                            <div class="product-tags"><span class="tag tag-featured">แนะนำ</span></div>
+                            <p class="eyebrow">SAMSUNG</p>
+                            <h3>Samsung Odyssey G9</h3>
+                            <p class="product-desc">จอโค้ง Ultra-wide สุดอลังการ</p>
+                            <div class="product-bottom"><strong>฿42,900</strong><span class="rating">★ 4.9</span></div><button class="text-link" type="button" data-open-product="6">ดูรายละเอียด <span aria-hidden="true">→</span></button></div>
+                    </article>
+                    <article class="product-card" data-product-card data-id="7" data-category="chair" data-search="herman miller aeron herman miller เก้าอี้ ergonomic ที่ดีที่สุดในโลก" data-record="{&quot;id&quot;:&quot;7&quot;,&quot;name&quot;:&quot;Herman Miller Aeron&quot;,&quot;brand&quot;:&quot;HERMAN MILLER&quot;,&quot;category&quot;:&quot;chair&quot;,&quot;price&quot;:52000,&quot;rating&quot;:5,&quot;image&quot;:&quot;assets/aeron.webp&quot;,&quot;videoUrl&quot;:&quot;https://www.youtube.com/watch?v=GyxcUcHg85I&quot;,&quot;shortDesc&quot;:&quot;เก้าอี้ Ergonomic ที่ดีที่สุดในโลก&quot;,&quot;desc&quot;:&quot;สุดยอดเก้าอี้เพื่อสุขภาพที่ผ่านการวิจัยมาอย่างยาวนาน นั่งทำงานได้ตลอดวันโดยไม่ปวดหลัง&quot;,&quot;isFeatured&quot;:true,&quot;weeklyPick&quot;:false,&quot;specs&quot;:[{&quot;label&quot;:&quot;วัสดุ&quot;,&quot;value&quot;:&quot;Pellicle Mesh&quot;},{&quot;label&quot;:&quot;รับประกัน&quot;,&quot;value&quot;:&quot;12 ปี&quot;}]}">
+                        <button class="product-image-button" type="button" data-open-product="7" aria-label="ดูรายละเอียด Herman Miller Aeron"><img class="product-image" src="assets/aeron.webp" alt="Herman Miller Aeron" loading="lazy" onerror="this.src='https://placehold.co/640x480/f1f5f9/64748b?text=DeskReview'"></button>
+                        <div class="product-content">
+                            <div class="product-tags"><span class="tag tag-featured">แนะนำ</span></div>
+                            <p class="eyebrow">HERMAN MILLER</p>
+                            <h3>Herman Miller Aeron</h3>
+                            <p class="product-desc">เก้าอี้ Ergonomic ที่ดีที่สุดในโลก</p>
+                            <div class="product-bottom"><strong>฿52,000</strong><span class="rating">★ 5.0</span></div><button class="text-link" type="button" data-open-product="7">ดูรายละเอียด <span aria-hidden="true">→</span></button></div>
+                    </article>
+                    <article class="product-card" data-product-card data-id="8" data-category="accessory" data-search="benq screenbar halo 2 benq โคมไฟติดจอลดแสงสะท้อน" data-record="{&quot;id&quot;:&quot;8&quot;,&quot;name&quot;:&quot;BenQ ScreenBar Halo 2&quot;,&quot;brand&quot;:&quot;BENQ&quot;,&quot;category&quot;:&quot;accessory&quot;,&quot;price&quot;:6490,&quot;rating&quot;:4.7,&quot;image&quot;:&quot;assets/benq.webp&quot;,&quot;videoUrl&quot;:&quot;https://www.youtube.com/watch?v=i_48HSZa_JM&quot;,&quot;shortDesc&quot;:&quot;โคมไฟติดจอลดแสงสะท้อน&quot;,&quot;desc&quot;:&quot;มาพร้อม Wireless Controller และไฟ Backlight ช่วยถนอมสายตาเวลาทำงานกลางคืน&quot;,&quot;isFeatured&quot;:true,&quot;weeklyPick&quot;:false,&quot;specs&quot;:[{&quot;label&quot;:&quot;การควบคุม&quot;,&quot;value&quot;:&quot;Wireless Controller&quot;},{&quot;label&quot;:&quot;อุณหภูมิสี&quot;,&quot;value&quot;:&quot;2700K - 6500K&quot;}]}">
+                        <button class="product-image-button" type="button" data-open-product="8" aria-label="ดูรายละเอียด BenQ ScreenBar Halo 2"><img class="product-image" src="assets/benq.webp" alt="BenQ ScreenBar Halo 2" loading="lazy" onerror="this.src='https://placehold.co/640x480/f1f5f9/64748b?text=DeskReview'"></button>
+                        <div class="product-content">
+                            <div class="product-tags"><span class="tag tag-featured">แนะนำ</span></div>
+                            <p class="eyebrow">BENQ</p>
+                            <h3>BenQ ScreenBar Halo 2</h3>
+                            <p class="product-desc">โคมไฟติดจอลดแสงสะท้อน</p>
+                            <div class="product-bottom"><strong>฿6,490</strong><span class="rating">★ 4.7</span></div><button class="text-link" type="button" data-open-product="8">ดูรายละเอียด <span aria-hidden="true">→</span></button></div>
+                    </article>
+                    <article class="product-card" data-product-card data-id="9" data-category="keyboard" data-search="royal kludge rk61 royal kludge คีย์บอร์ด mechanical 60% ไร้สายยอดฮิต" data-record="{&quot;id&quot;:&quot;9&quot;,&quot;name&quot;:&quot;Royal Kludge RK61&quot;,&quot;brand&quot;:&quot;ROYAL KLUDGE&quot;,&quot;category&quot;:&quot;keyboard&quot;,&quot;price&quot;:1490,&quot;rating&quot;:4.6,&quot;image&quot;:&quot;assets/rk.webp&quot;,&quot;videoUrl&quot;:&quot;https://www.youtube.com/watch?v=7C8BwmzC9A4&quot;,&quot;shortDesc&quot;:&quot;คีย์บอร์ด Mechanical 60% ไร้สายยอดฮิต&quot;,&quot;desc&quot;:&quot;คีย์บอร์ดขนาด 60% ที่คุ้มค่าที่สุด เชื่อมต่อได้ 3 โหมด (Bluetooth, 2.4G, สาย) มีไฟ RGB และสามารถเปลี่ยนสวิตช์ได้ (Hot-swappable) เหมาะสำหรับพื้นที่โต๊ะจำกัด&quot;,&quot;isFeatured&quot;:true,&quot;weeklyPick&quot;:false,&quot;specs&quot;:[{&quot;label&quot;:&quot;Layout&quot;,&quot;value&quot;:&quot;60% (61 ปุ่ม)&quot;},{&quot;label&quot;:&quot;การเชื่อมต่อ&quot;,&quot;value&quot;:&quot;Bluetooth / 2.4G / Type-C&quot;}]}">
+                        <button class="product-image-button" type="button" data-open-product="9" aria-label="ดูรายละเอียด Royal Kludge RK61"><img class="product-image" src="assets/rk.webp" alt="Royal Kludge RK61" loading="lazy" onerror="this.src='https://placehold.co/640x480/f1f5f9/64748b?text=DeskReview'"></button>
+                        <div class="product-content">
+                            <div class="product-tags"><span class="tag tag-featured">แนะนำ</span></div>
+                            <p class="eyebrow">ROYAL KLUDGE</p>
+                            <h3>Royal Kludge RK61</h3>
+                            <p class="product-desc">คีย์บอร์ด Mechanical 60% ไร้สายยอดฮิต</p>
+                            <div class="product-bottom"><strong>฿1,490</strong><span class="rating">★ 4.6</span></div><button class="text-link" type="button" data-open-product="9">ดูรายละเอียด <span aria-hidden="true">→</span></button></div>
+                    </article>
+                    <article class="product-card" data-product-card data-id="10" data-category="mouse" data-search="attack shark x3 attack shark เมาส์เกมมิ่งไร้สายน้ำหนักเบาเพียง 49g" data-record="{&quot;id&quot;:&quot;10&quot;,&quot;name&quot;:&quot;Attack Shark X3&quot;,&quot;brand&quot;:&quot;ATTACK SHARK&quot;,&quot;category&quot;:&quot;mouse&quot;,&quot;price&quot;:990,&quot;rating&quot;:4.5,&quot;image&quot;:&quot;assets/x3.webp&quot;,&quot;videoUrl&quot;:&quot;https://www.youtube.com/watch?v=GIHyYGQczPU&quot;,&quot;shortDesc&quot;:&quot;เมาส์เกมมิ่งไร้สายน้ำหนักเบาเพียง 49g&quot;,&quot;desc&quot;:&quot;เมาส์ไร้สายที่มาแรงที่สุดในงบหลักร้อย สเปคจัดเต็มด้วยเซนเซอร์ Pixart PAW3395 น้ำหนักเบามากเพียง 49 กรัม แบตเตอรี่อึด ใช้งานได้ยาวนาน จับถนัดมือ&quot;,&quot;isFeatured&quot;:true,&quot;weeklyPick&quot;:false,&quot;specs&quot;:[{&quot;label&quot;:&quot;เซนเซอร์&quot;,&quot;value&quot;:&quot;PAW3395 (26000 DPI)&quot;},{&quot;label&quot;:&quot;น้ำหนัก&quot;,&quot;value&quot;:&quot;49g&quot;}]}">
+                        <button class="product-image-button" type="button" data-open-product="10" aria-label="ดูรายละเอียด Attack Shark X3"><img class="product-image" src="assets/x3.webp" alt="Attack Shark X3" loading="lazy" onerror="this.src='https://placehold.co/640x480/f1f5f9/64748b?text=DeskReview'"></button>
+                        <div class="product-content">
+                            <div class="product-tags"><span class="tag tag-featured">แนะนำ</span></div>
+                            <p class="eyebrow">ATTACK SHARK</p>
+                            <h3>Attack Shark X3</h3>
+                            <p class="product-desc">เมาส์เกมมิ่งไร้สายน้ำหนักเบาเพียง 49g</p>
+                            <div class="product-bottom"><strong>฿990</strong><span class="rating">★ 4.5</span></div><button class="text-link" type="button" data-open-product="10">ดูรายละเอียด <span aria-hidden="true">→</span></button></div>
+                    </article>
+                    <article class="product-card" data-product-card data-id="11" data-category="monitor" data-search="aoc 24g2sp aoc จอเกมมิ่ง ips 165hz สุดคุ้ม" data-record="{&quot;id&quot;:&quot;11&quot;,&quot;name&quot;:&quot;AOC 24G2SP&quot;,&quot;brand&quot;:&quot;AOC&quot;,&quot;category&quot;:&quot;monitor&quot;,&quot;price&quot;:4590,&quot;rating&quot;:4.7,&quot;image&quot;:&quot;assets/aoc.webp&quot;,&quot;videoUrl&quot;:&quot;https://www.youtube.com/watch?v=FvOZvZpEjQI&quot;,&quot;shortDesc&quot;:&quot;จอเกมมิ่ง IPS 165Hz สุดคุ้ม&quot;,&quot;desc&quot;:&quot;มอนิเตอร์สำหรับเกมเมอร์ ขนาด 24 นิ้ว พาเนล IPS ให้สีสันสวยงาม อัตรารีเฟรช 165Hz ลื่นไหล ไม่มีสะดุด พร้อมขาตั้งที่ปรับระดับได้อิสระ&quot;,&quot;isFeatured&quot;:true,&quot;weeklyPick&quot;:false,&quot;specs&quot;:[{&quot;label&quot;:&quot;ขนาด&quot;,&quot;value&quot;:&quot;23.8 นิ้ว (IPS)&quot;},{&quot;label&quot;:&quot;Refresh Rate&quot;,&quot;value&quot;:&quot;165Hz&quot;}]}">
+                        <button class="product-image-button" type="button" data-open-product="11" aria-label="ดูรายละเอียด AOC 24G2SP"><img class="product-image" src="assets/aoc.webp" alt="AOC 24G2SP" loading="lazy" onerror="this.src='https://placehold.co/640x480/f1f5f9/64748b?text=DeskReview'"></button>
+                        <div class="product-content">
+                            <div class="product-tags"><span class="tag tag-featured">แนะนำ</span></div>
+                            <p class="eyebrow">AOC</p>
+                            <h3>AOC 24G2SP</h3>
+                            <p class="product-desc">จอเกมมิ่ง IPS 165Hz สุดคุ้ม</p>
+                            <div class="product-bottom"><strong>฿4,590</strong><span class="rating">★ 4.7</span></div><button class="text-link" type="button" data-open-product="11">ดูรายละเอียด <span aria-hidden="true">→</span></button></div>
+                    </article>
+                </div>
+                <p class="empty-state" id="empty-state" hidden>ไม่พบสินค้าที่ตรงกับการค้นหา ลองเปลี่ยนคำค้นหาหรือหมวดหมู่</p>
+            </div>
+        </section>
+
+        <section class="feature-band">
+            <div class="container feature-inner">
+                <div>
+                    <p class="eyebrow">MAKE YOUR SPACE BETTER</p>
+                    <h2>พื้นที่ทำงานที่ดี<br>เริ่มจากอุปกรณ์ที่ใช่</h2>
+                </div>
+                <p>เปรียบเทียบรายละเอียด จุดเด่น และราคา ก่อนตัดสินใจเลือกอุปกรณ์ที่เหมาะกับสไตล์การใช้งานของคุณ</p><a class="button button-light" href="#products">ค้นหาอุปกรณ์ <span aria-hidden="true">→</span></a></div>
+        </section>
+
+        <section class="section about-section" id="about">
+            <div class="container about-grid">
+                <div>
+                    <p class="eyebrow">ABOUT DESKREVIEW</p>
+                    <h2>เรื่องโต๊ะคอม<br>ให้เป็นเรื่องง่าย</h2>
+                </div>
+                <div>
+                    <p>DeskReview คือพื้นที่รวบรวมข้อมูลและรีวิวอุปกรณ์แต่งโต๊ะคอม เพื่อช่วยให้คุณค้นพบอุปกรณ์ที่ตอบโจทย์ทั้งการทำงานและการเล่นเกม</p>
+                    <p class="about-note">หมายเหตุ: ราคาและรายละเอียดสินค้าอาจเปลี่ยนแปลงตามร้านค้า ควรตรวจสอบข้อมูลล่าสุดก่อนสั่งซื้อ</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <dialog class="product-dialog" id="product-dialog"><button class="dialog-close" type="button" data-close-dialog aria-label="ปิดรายละเอียด">✕</button>
+        <div id="product-dialog-content"></div>
+    </dialog>
+    <footer class="site-footer">
+        <div class="container footer-inner"><a class="brand brand-footer" href="index.html">Desk<span>Review</span></a>
+            <p>© 2026 DeskReview. Built for desk setup lovers.</p><a href="index.html">กลับด้านบน ↑</a></div>
+    </footer>
+</body>
+
+</html>
